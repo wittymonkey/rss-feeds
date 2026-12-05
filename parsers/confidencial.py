@@ -23,23 +23,30 @@ class Feed(BaseFeed):
         response.raise_for_status()
         soup = BeautifulSoup(response.text, "html.parser")
 
-        articles = soup.find_all(name="article", attrs={"class": "archive-article"})
+        # Article blocks have several layouts (opening, bigPhoto, smallPhoto...),
+        # all sharing the "<layout>__titleLink" / "<layout>__leadin" class suffixes
+        articles = soup.find_all(name="article")
         if not articles:
             raise Exception(f"{self.name}: ⚠️ No articles found, maybe you should update the parser.")
         for article in articles:
-            e = article.find(name="a", attrs={"class": "archive-article-link"})
-            title = e.get("title", None)
-            if title and title not in ori_titles:
-                desc = article.find(attrs={"class": "archive-article-leadin-tit"}).text
-                date = re.search(r"\d{4}-\d{2}-\d{2}", e["href"]).group()
+            e = article.find(
+                name="a", attrs={"class": re.compile(r"__titleLink$")}, href=True
+            )
+            title_tag = article.find(attrs={"class": re.compile(r"__title$")})
+            if not e or not title_tag:
+                continue
+            title = title_tag.text.strip()
+            date = re.search(r"\d{4}-\d{2}-\d{2}", e["href"])
+            if title and date and title not in ori_titles:
+                desc = article.find(attrs={"class": re.compile(r"__leadin$")})
                 self.feed["entries"].append(
                     {
                         "title": title,
                         "link": e["href"],
-                        "published": arrow.get(date).strftime(
+                        "published": arrow.get(date.group()).strftime(
                             "%a, %d %b %Y %H:%M:%S+00:00"
                         ),
-                        "description": desc,
+                        "description": desc.text.strip() if desc else "",
                     }
                 )
 

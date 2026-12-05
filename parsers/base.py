@@ -52,6 +52,9 @@ class BaseFeed:
     def update(self):
         pass
 
+    def bypass_paywall(self, link):
+        return f"https://www.archivebuttons.com/articles?article={link}"
+
     def save(self):
         # Write dict to feed
         fg = FeedGenerator()

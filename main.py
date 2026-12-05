@@ -3,8 +3,8 @@ from parsers import dense_discovery, confidencial, elpais, abc
 
 feeds = [
     dense_discovery.Feed(),
-    # confidencial.BarnesFeed(),
-    # abc.SotoFeed(),
+    confidencial.BarnesFeed(),
+    abc.SotoFeed(),
     elpais.ArnauFeed(),
     elpais.FanjulFeed(),
     elpais.JuegoCienciaFeed(),
