@@ -75,14 +75,6 @@ class JuegoCienciaFeed(Feed):
         )
 
 
-class MolinaFeed(Feed):
-    def __init__(self):
-        super().__init__(
-            name="munoz-molina-elpais",
-            url="https://elpais.com/autor/antonio-munoz-molina/",
-        )
-
-
 class HancockFeed(Feed):
     def __init__(self):
         super().__init__(

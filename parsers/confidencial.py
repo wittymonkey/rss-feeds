@@ -50,19 +50,3 @@ class BarnesFeed(Feed):
             name="hector-g-barnes-confidencial",
             url="https://www.elconfidencial.com/autores/hector-g-barnes-120/",
         )
-
-
-class OlmosFeed(Feed):
-    def __init__(self):
-        super().__init__(
-            name="alberto-olmos-confidencial",
-            url="https://www.elconfidencial.com/autores/alberto-olmos-1137/",
-        )
-
-
-class SotoFeed(Feed):
-    def __init__(self):
-        super().__init__(
-            name="soto-ivars-confidencial",
-            url="https://www.elconfidencial.com/autores/juan-soto-ivars-203/",
-        )
