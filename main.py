@@ -1,4 +1,4 @@
-from parsers import dense_discovery, confidencial, elpais, theatlantic, abc
+from parsers import dense_discovery, confidencial, elpais, abc
 
 
 feeds = [
