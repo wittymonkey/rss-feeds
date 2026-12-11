@@ -6,211 +6,12 @@
     <description>This is a cool feed!</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 09 Dec 2026 23:13:20 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 01:16:42 +0000</lastBuildDate>
     <item>
-      <title>El periodista que se infiltró en Amazon ha vuelto a un lugar peor: los cursos de ligar para tíos</title>
-      <link>https://www.elconfidencial.com/cultura/2026-12-07/james-bloodworth-periodista-amazon-infiltro-grupos-ligar-hombres_4477521/</link>
-      <description>Antes de infiltrarse en Amazon, James Bloodworth pagó 2.000 libras por aprender a ligar. Dos décadas después ha vuelto a la machosfera para escribir 'Hombres de cristal', en el que analiza el negocio del miedo masculino</description>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Por qué odias cada vez más el verano (y qué desvela sobre lo que está ocurriendo en España)</title>
-      <link>https://www.elconfidencial.com/espana/2026-07-07/por-que-odias-verano-clase-media-espana_4384338/</link>
-      <pubDate>Tue, 07 Jul 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Tu vecino siempre canta los goles antes que tú: así funciona la España desincronizada</title>
-      <link>https://www.elconfidencial.com/cultura/2026-07-12/tu-vecino-canta-goles-antes-tu-espana-sincronizada_4386745/</link>
-      <pubDate>Sun, 12 Jul 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Da igual que seas el rey o tu vecino Paco: toda España se va a grabar viendo el partido</title>
-      <link>https://www.elconfidencial.com/cultura/2026-07-18/da-igual-rey-vecino-paco-grabar-viendo-futbol_4391284/</link>
-      <pubDate>Sat, 18 Jul 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Cuidado con estas carreras de moda: corren el riesgo de convertirse en una fábrica de parados</title>
-      <link>https://www.elconfidencial.com/espana/2026-07-20/cuidado-carreras-moda-peligro-convertirse-fabrica-parados_4391833/</link>
-      <pubDate>Mon, 20 Jul 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>El misterio de los Rubio: cómo una pequeña empresa familiar ha enseñado a escribir a millones de españoles</title>
-      <link>https://www.elconfidencial.com/empresas/2026-07-21/cuadernos-rubio-empresa-familiar-espana_4383144/</link>
-      <pubDate>Tue, 21 Jul 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Nadie se imaginaba que iba a ser el libro más vendido del verano: qué hay detrás de los murdokus</title>
-      <link>https://www.elconfidencial.com/cultura/2026-07-24/exito-inesperado-verano-libro-vendido-murdoku_4395113/</link>
-      <pubDate>Fri, 24 Jul 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>La izquierda regañona no puede permitir que nadie sea feliz en España</title>
-      <link>https://www.elconfidencial.com/cultura/2026-07-26/izquierda-reganona-no-puede-ser-feliz-espana_4395529/</link>
-      <pubDate>Sun, 26 Jul 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Ya soy funcionario, por fin puedo dedicar las tardes a escribir: si quieres ser artista, oposita</title>
-      <link>https://www.elconfidencial.com/cultura/2026-07-28/ya-soy-funcionario-puedo-dedicar-tardes-escribir_4393743/</link>
-      <pubDate>Tue, 28 Jul 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Dejamos de beber y salir de noche, ahora somos la sociedad más aburrida de la historia</title>
-      <link>https://www.elconfidencial.com/cultura/2026-08-01/dejamos-beber-salir-noche-ahora-sociedad-aburrida-historia_4389759/</link>
-      <pubDate>Sat, 01 Aug 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>El verano es para las cosas largas: por qué acabas de empezar una novela que no terminarás</title>
-      <link>https://www.elconfidencial.com/cultura/2026-08-05/verano-cosas-largas-empezar-novela-no-terminaras_4400996/</link>
-      <pubDate>Wed, 05 Aug 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Quién eres tú para decirme dónde puedo veranear</title>
-      <link>https://www.elconfidencial.com/cultura/2026-08-08/quien-eres-tu-para-decirme-donde-puedo-veranear_4401638/</link>
-      <pubDate>Sat, 08 Aug 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Se acabó la era de las plazas de 'parking' para todos: España se apunta a dejar de construirlas</title>
-      <link>https://www.elconfidencial.com/espana/2026-08-13/se-acabo-era-parkings-para-todos_4404969/</link>
-      <pubDate>Thu, 13 Aug 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Mi experiencia como hombre sin hijos en uno de esos lugares 'fathers only'</title>
-      <link>https://www.elconfidencial.com/cultura/2026-08-16/mi-experiencia-hombre-sin-hijos-hoteles-adults-only_4406149/</link>
-      <pubDate>Sun, 16 Aug 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>"Esta primavera me intentaron colar tres libros escritos con IA": las editoriales ya no saben quién escribe sus libros</title>
-      <link>https://www.elconfidencial.com/cultura/2026-08-16/esta-primavera-me-intentaron-colar-tres-libros-escritos-con-ia-las-editoriales-ya-no-saben-quien-escribe-sus-libros_4406642/</link>
-      <pubDate>Sun, 16 Aug 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Un mes complicado: así ha sido la vida de los argentinos en España después de la final del Mundial</title>
-      <link>https://www.elconfidencial.com/deportes/futbol/2026-08-19/argentinos-espana-mundial-futbol_4405053/</link>
-      <pubDate>Wed, 19 Aug 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Ya hay que ser cutre para irse de vacaciones a otro país</title>
-      <link>https://www.elconfidencial.com/cultura/2026-08-22/ya-hay-que-ser-cutre-irse-vacaciones-otro-pais_4407664/</link>
-      <pubDate>Sat, 22 Aug 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Por qué las universidades de andar por casa se caen de los 'rankings' (y quizá dé igual)</title>
-      <link>https://www.elconfidencial.com/espana/2026-08-23/por-que-universidades-andar-casa-se-caen-rankings_4409442/</link>
-      <pubDate>Sun, 23 Aug 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Tu profesor de escritura no ha publicado un libro en su vida: cuidado con los cursitos</title>
-      <link>https://www.elconfidencial.com/cultura/2026-09-19/profesor-escritura-no-ha-publicado-libro-timo-talleres_4383247/</link>
-      <pubDate>Sat, 19 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Qué está pasando con los hijos de las clases altas españolas (y por qué se parecen más a las bajas)</title>
-      <link>https://www.elconfidencial.com/espana/2026-09-24/que-esta-pasando-hijos-clases-altas-espanolas-cbtr_4430077/</link>
-      <pubDate>Thu, 24 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>La conjura de los casifamosetes, esa gente que solo se lleva con otros casifamosetes</title>
-      <link>https://www.elconfidencial.com/cultura/2026-09-27/conjura-casifamosetes-gente-solo-se-relaciona-casifamosetes_4426855/</link>
-      <pubDate>Sun, 27 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Dentro de la guerra por la renta antigua: detectives a la caza del fraude y un pastel muy jugoso</title>
-      <link>https://www.elconfidencial.com/vivienda/2026-09-27/dentro-guerra-pastel-renta-antigua-detectives-abogados-caza-fraude_4432431/</link>
-      <pubDate>Sun, 27 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>¿El 15-M de la generación Z? Por qué 2026 no puede ser un nuevo 2011</title>
-      <link>https://www.elconfidencial.com/espana/2026-09-30/15m-generacion-z-no-puede-igual-2011-2026_4434750/</link>
-      <pubDate>Wed, 30 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>¿Vivienda, qué vivienda? La mayoría no tiene ningún problema con la vivienda</title>
-      <link>https://www.elconfidencial.com/cultura/2026-10-03/vivienda-que-vivienda-mayoria-no-tiene-ningun-problema_4435305/</link>
-      <pubDate>Sat, 03 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Dentro de la fábrica de la que salen los futuros "currantes" de los restaurantes</title>
-      <link>https://www.elconfidencial.com/economia/2026-10-10/dentro-fabrica-salen-futuros-currantes-restaurantes-cbtrrptj_4442214/</link>
-      <pubDate>Sat, 10 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Por qué los hombres ya no publicamos en redes sociales</title>
-      <link>https://www.elconfidencial.com/cultura/2026-10-11/por-que-hombres-no-publicamos-en-redes-sociales_4439410/</link>
-      <pubDate>Sun, 11 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Las otras puñaladas (electorales) que vienen: a algunos partidos les sobran hombres y a otros, mujeres</title>
-      <link>https://www.elconfidencial.com/espana/2026-10-12/elecciones-generales-punaladas-listas-candidatos-hombre-mujer_4440534/</link>
-      <pubDate>Mon, 12 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>A la caza de profesores: así funciona la "guerra" de los colegios por encontrar los mejores docentes</title>
-      <link>https://www.elconfidencial.com/espana/2026-10-16/guerra-colegios-mejores-docentes_4445005/</link>
-      <pubDate>Fri, 16 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>La España Canal Plus: de los sueños de la clase media a la decepción obrera</title>
-      <link>https://www.elconfidencial.com/cultura/2026-10-17/la-espana-canal-plus-suenos-clase-media-decepcion-obrera_4444089/</link>
-      <pubDate>Sat, 17 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Estos pensionistas están más enfadados que nunca, y pueden tener (otra vez) la llave de las elecciones</title>
-      <link>https://www.elconfidencial.com/espana/2026-10-18/estos-pensionistas-enfadados-llave-elecciones-cbtrrptj_4446817/</link>
-      <pubDate>Sun, 18 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Estoy harto de ser la mejor versión de mí mismo: vuelvo al café</title>
-      <link>https://www.elconfidencial.com/cultura/2026-10-25/estoy-harto-ser-mejor-version-mi-mismo-vuelvo-cafe_4449212/</link>
-      <pubDate>Sun, 25 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>En mi barrio ya no hay vida, solo casas feas y trasteros</title>
-      <link>https://www.elconfidencial.com/cultura/2026-10-31/en-mi-barrio-no-hay-vida-solo-casas-feas-trasteros_4453367/</link>
-      <pubDate>Sat, 31 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Qué dicen de la tragedia de Urda quienes llevan décadas estudiando el error humano en accidentes</title>
-      <link>https://www.elconfidencial.com/tecnologia/2026-10-31/que-dicen-tragedia-urda-llevan-decadas-estudiando-error-humano_4456515/</link>
-      <pubDate>Sat, 31 Oct 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Ya no hay nada barato: por qué hasta una triste hamburguesa cuesta una pasta</title>
-      <link>https://www.elconfidencial.com/cultura/2026-11-08/espana-cutre-falso-prestigio-triste-hamburguesa-cuesta-pasta_4458247/</link>
-      <description>Antes había cosas baratas y malas, y no engañaban a nadie. Ahora lo que era barato se acerca al precio de lo bueno, va de premium y sigue sin serlo. Se llama 'cheapflation': ya no queda nada barato de verdad</description>
-      <pubDate>Sun, 08 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>"Algo raro pasa con la vivienda": viaje a la ciudad que pierde población pero donde hay codazos por los pisos</title>
-      <link>https://www.elconfidencial.com/economia/2026-11-09/vivienda-viaje-ciudad-pierde-poblacion-codazos-vivienda-cbtrrptj_4460690/</link>
-      <description>Talavera pierde vecinos y tiene una de las tasas de paro más altas de España, pero sus pisos se reservan en horas. Mientras sus jóvenes se van a trabajar a Madrid, los inversores y los expulsados por el precio de la vivienda recorren el camino contrario</description>
-      <pubDate>Mon, 09 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Tu Madrid no ha muerto: el Oskar Burger sigue abierto en Móstoles (pero no vas a ir)</title>
-      <link>https://www.elconfidencial.com/cultura/2026-11-14/tu-madrid-no-ha-muerto-oskar-burger-sigue-abierto-mostoles_4463956/</link>
-      <description>Ha cerrado el Oskar Burger de Santo Domingo y Madrid vuelve a entonar su canto fúnebre. Pero el Oskar sigue abierto en Móstoles y Getafe: olvidamos demasiado a menudo que la periferia existe</description>
-      <pubDate>Sat, 14 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>¿El último joven moderado de España? Este veinteañero quiere dar voz al centro que nadie escucha</title>
-      <link>https://www.elconfidencial.com/espana/2026-11-16/tomas-guell-ultimo-joven-moderado-espana-lideremos-cbtrntrv_4464550/</link>
-      <description>En un país cada vez más polarizado, el centro parece haber desaparecido. Pero no es así: casos como el de Lideremos, un "think tank startupero" según su líder, muestran que pueden mover los hilos sin hacer ruido</description>
-      <pubDate>Mon, 16 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Qué pasa cuando el Estado gestiona la educación directamente: paga más (pero no sale bien)</title>
-      <link>https://www.elconfidencial.com/espana/2026-11-22/unicos-colegios-espana-dependen-estado-ceuta-melilla-no-sale-bien_4469533/</link>
-      <pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>¿Vasectomías forzosas a los hombres de 40? Qué ocurriría si también se nos pasase el arroz</title>
-      <link>https://www.elconfidencial.com/cultura/2026-11-22/vasectomia-forzada-hombres-pasar-arroz_4462903/</link>
-      <pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>A veces está bien que los negocios cierren: hasta siempre, Gruta 77</title>
-      <link>https://www.elconfidencial.com/cultura/2026-11-28/a-veces-esta-bien-negocios-cierren-hasta-siempre-gruta-77_4474214/</link>
-      <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
+      <title>Ni toldo verde ni piscinas: la que decide es la España del blanco y negro</title>
+      <link>https://www.elconfidencial.com/cultura/2026-12-06/ni-toldo-verde-ni-piscinas-decide-espana-blanco-negro_4478450/</link>
+      <description>Ni el toldo verde del desarrollismo ni la piscina de la burbuja: la España que hoy decide vive en bloques cebra, es nueva propietaria y quiere estabilidad. La crisis de la vivienda ha fabricado su propia clase conservadora</description>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Viaje al barrio de Granada que clava los resultados de las elecciones: "Aquí se intuye qué puede pasar"</title>
@@ -219,10 +20,209 @@
       <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Ni toldo verde ni piscinas: la que decide es la España del blanco y negro</title>
-      <link>https://www.elconfidencial.com/cultura/2026-12-06/ni-toldo-verde-ni-piscinas-decide-espana-blanco-negro_4478450/</link>
-      <description>Ni el toldo verde del desarrollismo ni la piscina de la burbuja: la España que hoy decide vive en bloques cebra, es nueva propietaria y quiere estabilidad. La crisis de la vivienda ha fabricado su propia clase conservadora</description>
-      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+      <title>A veces está bien que los negocios cierren: hasta siempre, Gruta 77</title>
+      <link>https://www.elconfidencial.com/cultura/2026-11-28/a-veces-esta-bien-negocios-cierren-hasta-siempre-gruta-77_4474214/</link>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>¿Vasectomías forzosas a los hombres de 40? Qué ocurriría si también se nos pasase el arroz</title>
+      <link>https://www.elconfidencial.com/cultura/2026-11-22/vasectomia-forzada-hombres-pasar-arroz_4462903/</link>
+      <pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Qué pasa cuando el Estado gestiona la educación directamente: paga más (pero no sale bien)</title>
+      <link>https://www.elconfidencial.com/espana/2026-11-22/unicos-colegios-espana-dependen-estado-ceuta-melilla-no-sale-bien_4469533/</link>
+      <pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>¿El último joven moderado de España? Este veinteañero quiere dar voz al centro que nadie escucha</title>
+      <link>https://www.elconfidencial.com/espana/2026-11-16/tomas-guell-ultimo-joven-moderado-espana-lideremos-cbtrntrv_4464550/</link>
+      <description>En un país cada vez más polarizado, el centro parece haber desaparecido. Pero no es así: casos como el de Lideremos, un "think tank startupero" según su líder, muestran que pueden mover los hilos sin hacer ruido</description>
+      <pubDate>Mon, 16 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Tu Madrid no ha muerto: el Oskar Burger sigue abierto en Móstoles (pero no vas a ir)</title>
+      <link>https://www.elconfidencial.com/cultura/2026-11-14/tu-madrid-no-ha-muerto-oskar-burger-sigue-abierto-mostoles_4463956/</link>
+      <description>Ha cerrado el Oskar Burger de Santo Domingo y Madrid vuelve a entonar su canto fúnebre. Pero el Oskar sigue abierto en Móstoles y Getafe: olvidamos demasiado a menudo que la periferia existe</description>
+      <pubDate>Sat, 14 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>"Algo raro pasa con la vivienda": viaje a la ciudad que pierde población pero donde hay codazos por los pisos</title>
+      <link>https://www.elconfidencial.com/economia/2026-11-09/vivienda-viaje-ciudad-pierde-poblacion-codazos-vivienda-cbtrrptj_4460690/</link>
+      <description>Talavera pierde vecinos y tiene una de las tasas de paro más altas de España, pero sus pisos se reservan en horas. Mientras sus jóvenes se van a trabajar a Madrid, los inversores y los expulsados por el precio de la vivienda recorren el camino contrario</description>
+      <pubDate>Mon, 09 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Ya no hay nada barato: por qué hasta una triste hamburguesa cuesta una pasta</title>
+      <link>https://www.elconfidencial.com/cultura/2026-11-08/espana-cutre-falso-prestigio-triste-hamburguesa-cuesta-pasta_4458247/</link>
+      <description>Antes había cosas baratas y malas, y no engañaban a nadie. Ahora lo que era barato se acerca al precio de lo bueno, va de premium y sigue sin serlo. Se llama 'cheapflation': ya no queda nada barato de verdad</description>
+      <pubDate>Sun, 08 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Qué dicen de la tragedia de Urda quienes llevan décadas estudiando el error humano en accidentes</title>
+      <link>https://www.elconfidencial.com/tecnologia/2026-10-31/que-dicen-tragedia-urda-llevan-decadas-estudiando-error-humano_4456515/</link>
+      <pubDate>Sat, 31 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>En mi barrio ya no hay vida, solo casas feas y trasteros</title>
+      <link>https://www.elconfidencial.com/cultura/2026-10-31/en-mi-barrio-no-hay-vida-solo-casas-feas-trasteros_4453367/</link>
+      <pubDate>Sat, 31 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Estoy harto de ser la mejor versión de mí mismo: vuelvo al café</title>
+      <link>https://www.elconfidencial.com/cultura/2026-10-25/estoy-harto-ser-mejor-version-mi-mismo-vuelvo-cafe_4449212/</link>
+      <pubDate>Sun, 25 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Estos pensionistas están más enfadados que nunca, y pueden tener (otra vez) la llave de las elecciones</title>
+      <link>https://www.elconfidencial.com/espana/2026-10-18/estos-pensionistas-enfadados-llave-elecciones-cbtrrptj_4446817/</link>
+      <pubDate>Sun, 18 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>La España Canal Plus: de los sueños de la clase media a la decepción obrera</title>
+      <link>https://www.elconfidencial.com/cultura/2026-10-17/la-espana-canal-plus-suenos-clase-media-decepcion-obrera_4444089/</link>
+      <pubDate>Sat, 17 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>A la caza de profesores: así funciona la "guerra" de los colegios por encontrar los mejores docentes</title>
+      <link>https://www.elconfidencial.com/espana/2026-10-16/guerra-colegios-mejores-docentes_4445005/</link>
+      <pubDate>Fri, 16 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Las otras puñaladas (electorales) que vienen: a algunos partidos les sobran hombres y a otros, mujeres</title>
+      <link>https://www.elconfidencial.com/espana/2026-10-12/elecciones-generales-punaladas-listas-candidatos-hombre-mujer_4440534/</link>
+      <pubDate>Mon, 12 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Por qué los hombres ya no publicamos en redes sociales</title>
+      <link>https://www.elconfidencial.com/cultura/2026-10-11/por-que-hombres-no-publicamos-en-redes-sociales_4439410/</link>
+      <pubDate>Sun, 11 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Dentro de la fábrica de la que salen los futuros "currantes" de los restaurantes</title>
+      <link>https://www.elconfidencial.com/economia/2026-10-10/dentro-fabrica-salen-futuros-currantes-restaurantes-cbtrrptj_4442214/</link>
+      <pubDate>Sat, 10 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>¿Vivienda, qué vivienda? La mayoría no tiene ningún problema con la vivienda</title>
+      <link>https://www.elconfidencial.com/cultura/2026-10-03/vivienda-que-vivienda-mayoria-no-tiene-ningun-problema_4435305/</link>
+      <pubDate>Sat, 03 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>¿El 15-M de la generación Z? Por qué 2026 no puede ser un nuevo 2011</title>
+      <link>https://www.elconfidencial.com/espana/2026-09-30/15m-generacion-z-no-puede-igual-2011-2026_4434750/</link>
+      <pubDate>Wed, 30 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Dentro de la guerra por la renta antigua: detectives a la caza del fraude y un pastel muy jugoso</title>
+      <link>https://www.elconfidencial.com/vivienda/2026-09-27/dentro-guerra-pastel-renta-antigua-detectives-abogados-caza-fraude_4432431/</link>
+      <pubDate>Sun, 27 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>La conjura de los casifamosetes, esa gente que solo se lleva con otros casifamosetes</title>
+      <link>https://www.elconfidencial.com/cultura/2026-09-27/conjura-casifamosetes-gente-solo-se-relaciona-casifamosetes_4426855/</link>
+      <pubDate>Sun, 27 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Qué está pasando con los hijos de las clases altas españolas (y por qué se parecen más a las bajas)</title>
+      <link>https://www.elconfidencial.com/espana/2026-09-24/que-esta-pasando-hijos-clases-altas-espanolas-cbtr_4430077/</link>
+      <pubDate>Thu, 24 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Tu profesor de escritura no ha publicado un libro en su vida: cuidado con los cursitos</title>
+      <link>https://www.elconfidencial.com/cultura/2026-09-19/profesor-escritura-no-ha-publicado-libro-timo-talleres_4383247/</link>
+      <pubDate>Sat, 19 Sep 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Por qué las universidades de andar por casa se caen de los 'rankings' (y quizá dé igual)</title>
+      <link>https://www.elconfidencial.com/espana/2026-08-23/por-que-universidades-andar-casa-se-caen-rankings_4409442/</link>
+      <pubDate>Sun, 23 Aug 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Ya hay que ser cutre para irse de vacaciones a otro país</title>
+      <link>https://www.elconfidencial.com/cultura/2026-08-22/ya-hay-que-ser-cutre-irse-vacaciones-otro-pais_4407664/</link>
+      <pubDate>Sat, 22 Aug 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Un mes complicado: así ha sido la vida de los argentinos en España después de la final del Mundial</title>
+      <link>https://www.elconfidencial.com/deportes/futbol/2026-08-19/argentinos-espana-mundial-futbol_4405053/</link>
+      <pubDate>Wed, 19 Aug 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>"Esta primavera me intentaron colar tres libros escritos con IA": las editoriales ya no saben quién escribe sus libros</title>
+      <link>https://www.elconfidencial.com/cultura/2026-08-16/esta-primavera-me-intentaron-colar-tres-libros-escritos-con-ia-las-editoriales-ya-no-saben-quien-escribe-sus-libros_4406642/</link>
+      <pubDate>Sun, 16 Aug 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Mi experiencia como hombre sin hijos en uno de esos lugares 'fathers only'</title>
+      <link>https://www.elconfidencial.com/cultura/2026-08-16/mi-experiencia-hombre-sin-hijos-hoteles-adults-only_4406149/</link>
+      <pubDate>Sun, 16 Aug 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Se acabó la era de las plazas de 'parking' para todos: España se apunta a dejar de construirlas</title>
+      <link>https://www.elconfidencial.com/espana/2026-08-13/se-acabo-era-parkings-para-todos_4404969/</link>
+      <pubDate>Thu, 13 Aug 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Quién eres tú para decirme dónde puedo veranear</title>
+      <link>https://www.elconfidencial.com/cultura/2026-08-08/quien-eres-tu-para-decirme-donde-puedo-veranear_4401638/</link>
+      <pubDate>Sat, 08 Aug 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>El verano es para las cosas largas: por qué acabas de empezar una novela que no terminarás</title>
+      <link>https://www.elconfidencial.com/cultura/2026-08-05/verano-cosas-largas-empezar-novela-no-terminaras_4400996/</link>
+      <pubDate>Wed, 05 Aug 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Dejamos de beber y salir de noche, ahora somos la sociedad más aburrida de la historia</title>
+      <link>https://www.elconfidencial.com/cultura/2026-08-01/dejamos-beber-salir-noche-ahora-sociedad-aburrida-historia_4389759/</link>
+      <pubDate>Sat, 01 Aug 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Ya soy funcionario, por fin puedo dedicar las tardes a escribir: si quieres ser artista, oposita</title>
+      <link>https://www.elconfidencial.com/cultura/2026-07-28/ya-soy-funcionario-puedo-dedicar-tardes-escribir_4393743/</link>
+      <pubDate>Tue, 28 Jul 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>La izquierda regañona no puede permitir que nadie sea feliz en España</title>
+      <link>https://www.elconfidencial.com/cultura/2026-07-26/izquierda-reganona-no-puede-ser-feliz-espana_4395529/</link>
+      <pubDate>Sun, 26 Jul 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Nadie se imaginaba que iba a ser el libro más vendido del verano: qué hay detrás de los murdokus</title>
+      <link>https://www.elconfidencial.com/cultura/2026-07-24/exito-inesperado-verano-libro-vendido-murdoku_4395113/</link>
+      <pubDate>Fri, 24 Jul 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>El misterio de los Rubio: cómo una pequeña empresa familiar ha enseñado a escribir a millones de españoles</title>
+      <link>https://www.elconfidencial.com/empresas/2026-07-21/cuadernos-rubio-empresa-familiar-espana_4383144/</link>
+      <pubDate>Tue, 21 Jul 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Cuidado con estas carreras de moda: corren el riesgo de convertirse en una fábrica de parados</title>
+      <link>https://www.elconfidencial.com/espana/2026-07-20/cuidado-carreras-moda-peligro-convertirse-fabrica-parados_4391833/</link>
+      <pubDate>Mon, 20 Jul 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Da igual que seas el rey o tu vecino Paco: toda España se va a grabar viendo el partido</title>
+      <link>https://www.elconfidencial.com/cultura/2026-07-18/da-igual-rey-vecino-paco-grabar-viendo-futbol_4391284/</link>
+      <pubDate>Sat, 18 Jul 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Tu vecino siempre canta los goles antes que tú: así funciona la España desincronizada</title>
+      <link>https://www.elconfidencial.com/cultura/2026-07-12/tu-vecino-canta-goles-antes-tu-espana-sincronizada_4386745/</link>
+      <pubDate>Sun, 12 Jul 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Por qué odias cada vez más el verano (y qué desvela sobre lo que está ocurriendo en España)</title>
+      <link>https://www.elconfidencial.com/espana/2026-07-07/por-que-odias-verano-clase-media-espana_4384338/</link>
+      <pubDate>Tue, 07 Jul 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>El periodista que se infiltró en Amazon ha vuelto a un lugar peor: los cursos de ligar para tíos</title>
+      <link>https://www.elconfidencial.com/cultura/2026-12-07/james-bloodworth-periodista-amazon-infiltro-grupos-ligar-hombres_4477521/</link>
+      <description>Antes de infiltrarse en Amazon, James Bloodworth pagó 2.000 libras por aprender a ligar. Dos décadas después ha vuelto a la machosfera para escribir 'Hombres de cristal', en el que analiza el negocio del miedo masculino</description>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
